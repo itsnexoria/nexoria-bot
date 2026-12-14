@@ -1,0 +1,23 @@
+node_modules/
+.env
+
+# Local secrets and runtime files
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+# Dependencies and generated output
+dist/
+coverage/
+*.log
+*.tmp
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+bot.db
+bot.db-*
+*.sqlite
+*.sqlite3
